@@ -283,3 +283,11 @@ MIT — livre para uso em portfólio e projetos pessoais.
 <p align="center">
   Feito com ❤️ usando Next.js, Supabase e OpenAI
 </p>
+
+
+## 👤 Autor
+
+**Ricardo Cunha**
+- 📧 ricardorcunha96@gmail.com
+- 💼 https://www.linkedin.com/in/ricardo-rodrigues-201442378/
+- 🐙 https://github.com/Ricardorcunha
